@@ -60,7 +60,7 @@ Predictions are based on user-provided weather conditions, not live weather data
 
 ## Deployment
 
-Streamlit Community Cloud — deployment pending.
+Streamlit Community Cloud - deployment pending.
 
 ---
 
